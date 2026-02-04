@@ -1,0 +1,14 @@
+{% extends 'pages/base.html' %}
+{% block title %}{{ title }}{% endblock %}
+{% block header_title %}{{ subtitle }}{% endblock %}
+{% block content %}
+<div class="container">
+    <div class="row">
+        <div class="col-lg-6 ms-auto">
+            <p class="lead"><strong>Email:</strong> {{ email }}</p>
+            <p class="lead"><strong>Address:</strong> {{ address }}</p>
+            <p class="lead"><strong>Phone:</strong> {{ phone }}</p>
+        </div>
+    </div>
+</div>
+{% endblock %}
